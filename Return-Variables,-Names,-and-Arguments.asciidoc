@@ -1,0 +1,25 @@
+Return variables in Flogo are modeled around fortran syntax.
+The return variable and type must be declared within
+the function header as so:
+
+TYPE(VARIABLENAME)
+
+
+Function names are found proceding the "def" token and return
+variable token.
+
+Arguments are found within the parenthesis proceding the Function
+and prior to the Function container "{}" like so:
+
+NAME(ARGS)
+
+
+Here is a small example for context:
+
+def int(sum) add(int a, int b){
+  sum = a + b
+}
+
+The return variable for the "add" function is "sum" which is a 
+type "int" and has integer "a" and "b" as input arguments.
+
