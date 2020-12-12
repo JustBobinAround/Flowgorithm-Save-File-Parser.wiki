@@ -1,0 +1,14 @@
+Just as Java requires "public static void main(String args[]){}" 
+in order for the compiler to understad where the starting 
+instructions are, so does Flogoscript. This is denoted as follows:
+
+def void() Main(){
+
+  YOUR MAIN CODE HERE...
+
+}
+
+The "def" token denotes the declaration of a function much like python.
+The "void()" token denotes what the return variable type is. The
+Main function will always be void(). The "Main()" is the name of the function,
+it is case sensitive. The parser will not return an error if Main is lower case!
