@@ -5,6 +5,7 @@ the function header as so:
 TYPE(VARIABLENAME)
 
 
+
 Function names are found proceding the "def" token and return
 variable token.
 
@@ -12,6 +13,7 @@ Arguments are found within the parenthesis proceding the Function
 and prior to the Function container "{}" like so:
 
 NAME(ARGS)
+
 
 
 Here is a small example for context:
